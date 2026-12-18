@@ -115,7 +115,7 @@ Scripts 2-5 are run as slurm job arrays for parallel processing of multiple samp
   ```
   sbatch ./script5_CICERO.sh sample_sheet.txt aligned_bams/ rnapeg_junctions/ cicero_output/
   ```
-* CICERO can take a long time to run, so the script header requests up to 10 days on the `long_free` partition.
+* CICERO can take a long time to run, so the script header requests up to 10 days on the `long_free` partition. This can be reduced to 3 days using the `default_free` partition in some cases for quicker results.
 * CICERO is run with the following settings, which can be edited within the script. Please see the [CICERO documentation](https://github.com/stjude/CICERO#running) for further details.
     * `-no-optimize` turns off the CICERO default settings so that the values below are used instead.
     * `-t 200000` and `-s 5` mean that samples with more than 200,000 soft-clipped positions require at least 5 supporting reads at each position. This reduces the run time, but fusions with low read support may be missed in these samples.
