@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --account=rockhpc_sccrukomics
+#SBATCH --account=XXXXX
 #SBATCH --partition=default_free
 #SBATCH --mem=50G
 #SBATCH --time=23:00:00
